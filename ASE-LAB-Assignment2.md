@@ -23,7 +23,7 @@ Created Wireframes using various shapes in Creately.
 
 ## Question 2:
 
-### Login: Create 2 buttons login, register.
+  Login: Create 2 buttons login, register.
 
   On clicking register button, page needs to transition to register page.
   On clicking login, it navigates to home page.
@@ -39,7 +39,7 @@ In Login page, two buttons are created and labeled as login and register. On cli
 
 ## Question 3:
 
-### Register: Should have a form to take basic information from the user.
+Register: Should have a form to take basic information from the user.
 
 ### Brief Description about my implementation:
 
@@ -53,7 +53,7 @@ In registration page, a form is displayed which allows user to enter their detai
 
 ## Question 4:
 
-### Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
+Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
 
 ### Brief Description about my implementation:
 
@@ -65,7 +65,8 @@ The user is allowed to enter start and end points. Using google API's, the drivi
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/auto.png)
 
-## Direction and Weather: 
+### _Direction and Weather:_
+
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/direction%26weather.png)
 
 ## Question 5:
@@ -79,7 +80,8 @@ http://www.jslint.com/
 JavaScript code quality is checked using online tool JSLint.
 
 ### Screenshot:
-![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/JSLint2.png)
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/JSlint.png)
 
 
 
