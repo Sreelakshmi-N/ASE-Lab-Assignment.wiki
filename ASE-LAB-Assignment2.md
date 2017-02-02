@@ -12,18 +12,18 @@ Created Wireframes using various shapes in Creately.
 
 ## Screenshot
 
-_Login Wireframe:_
+### _Login Wireframe:_
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/login.PNG)
 
-_Register Wireframe:_
+### _Register Wireframe:_
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/registration%20page.PNG)
 
-_Home Wireframe_
+### _Home Wireframe_
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/Home%20page.PNG)
 
 ## Question 2:
 
-Login: Create 2 buttons login, register.
+### Login: Create 2 buttons login, register.
 
   On clicking register button, page needs to transition to register page.
   On clicking login, it navigates to home page.
@@ -39,7 +39,7 @@ In Login page, two buttons are created and labeled as login and register. On cli
 
 ## Question 3:
 
-Register: Should have a form to take basic information from the user.
+### Register: Should have a form to take basic information from the user.
 
 ### Brief Description about my implementation:
 
@@ -47,13 +47,13 @@ In registration page, a form is displayed which allows user to enter their detai
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/registerscreen.png)
 
-![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/loginscreen.jpg.png)
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/loginscreen..png)
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/localstorage.png)
 
 ## Question 4:
 
-Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
+### Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.
 
 ### Brief Description about my implementation:
 
@@ -61,7 +61,8 @@ The user is allowed to enter start and end points. Using google API's, the drivi
 
 ## Screenshot:
 
-_Autocomplete feature:_
+### _Autocomplete feature:_
+
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/auto.png)
 
 ## Direction and Weather: 
@@ -71,10 +72,14 @@ _Autocomplete feature:_
 
 Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint 
 
+http://www.jslint.com/
 
 ### Brief Description about my implementation:
 
 JavaScript code quality is checked using online tool JSLint.
+
+### Screenshot:
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab%202/Documentation/JSLint2.png)
 
 
 
