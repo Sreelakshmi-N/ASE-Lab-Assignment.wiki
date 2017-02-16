@@ -47,7 +47,7 @@ Create an Android App that uses any API and the app must have a login page, regi
 
 • By moving the map to the required location, one can see places in surroundings.
 
-![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab4/Documentation/Screenshot_20170216-005147.png)
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab4/Documentation/direct%20to%20location.png)
 
 • Click on any place in map and select the place.
 
@@ -55,9 +55,7 @@ Create an Android App that uses any API and the app must have a login page, regi
 
 • After selecting the place, information of that place will be displayed.
 
-![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab4/Documentation/Screenshot_20170216-015829.png)
-
-![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab4/Documentation/Screenshot_20170216-015939.png)
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab4/Documentation/information.png)
 
 • References:
 
