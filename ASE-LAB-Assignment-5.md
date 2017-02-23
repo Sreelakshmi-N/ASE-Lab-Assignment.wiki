@@ -2,7 +2,7 @@
 
 ## Class ID: 60
 
-Question:
+## Question:
 
 1. Create an Android application for users’ signup 
 
@@ -24,40 +24,41 @@ On clicking the upload button on register page it will ask to upload image from 
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/upload%20image.JPG)
 
-Image Uploaded from gallery:
+### Image Uploaded from gallery:
 On clicking the "Get Address" the address will be automatically populated based on location
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/Get%20address.JPG)
 
-Homepage1 with gallery upload:
+### Homepage1 with gallery upload:
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/home1gallery.JPG)
 
-Homepage2 with gallery upload:
+### Homepage2 with gallery upload:
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/home2gallery.JPG)
 
-Homepage3 with gallery upload:
+### Homepage3 with gallery upload:
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/home3gallery.JPG)
 
-Upload image through camera:
+### Upload image through camera:
+
 On clicking the android image on the page the camera will open. On taking picture the photo will be uploaded to the register page.
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/image%20upload.JPG)
 
-Image Uploaded from Camera:
+### Image Uploaded from Camera:
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/camera.JPG)
 
-Homepage1 with camera image:
+### Homepage1 with camera image:
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/home1camera.JPG)
 
-Homepage2 with camera image:
+### Homepage2 with camera image:
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/home2camera.JPG)
 
-Homepage3 with camera image:
+### Homepage3 with camera image:
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab5/Documentation/home3camera.JPG)
