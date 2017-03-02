@@ -5,8 +5,8 @@
 
 The additional features added to my application are: 
 
-1. The VR Player
-2. Treasure Hunt
+1. The VR Application
+2. Treasure Hunt Game
 3. Smart Watch 
 
 ### API/Software Used:
