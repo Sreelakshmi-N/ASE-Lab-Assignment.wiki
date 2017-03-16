@@ -131,7 +131,7 @@ This is how mashup page displays description about current coordinates!!
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab8/documentation/yslowmashup3.png)
 
 
-References
+## References
 
 ASE Tutorial-7
 
