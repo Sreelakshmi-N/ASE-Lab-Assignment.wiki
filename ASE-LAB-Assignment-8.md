@@ -129,3 +129,16 @@ This is how mashup page displays description about current coordinates!!
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab8/documentation/yslowmashup2.png)
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab8/documentation/yslowmashup3.png)
+
+
+References
+
+ASE Tutorial-7
+
+http://stackoverflow.com
+
+http://ngcordova.com/docs/plugins/
+
+http://yslow.org/
+
+
