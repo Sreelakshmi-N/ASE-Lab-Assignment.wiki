@@ -32,9 +32,9 @@ Annotating/organizing content using the Knowledge Graph entities.
 
 ### **Dandelion text classification analysis API:**
 
-This API classifies short documents into a set of user-defined classes. It's a very powerful and
+This API classifies short documents into a set of user-defined classes. It's a very powerful and customizable tool for 
 
-customizable tool for text classification, and defining your own models.
+text classification, and defining your own models.
 
 ### **The Rest Mashup Application consists of the following pages:**
 
@@ -92,6 +92,51 @@ The finresult page is nothing but the final output of my private REST Service an
 
 ## Screenshots
 
-Web Application
+### Web Application
 
 This is Server.js running for setting up the HTTPServer for handling requests!!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_1.png)
+
+This is the Client.js running for handling the responses and also for setting the URL pattern
+
+for home page so that the response is presented in an user-friendly format!!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_2.png)
+
+This is the main home page of my application and above you can see that it is running on HTTPServer that we created!!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_8.PNG)
+
+This is giving in input in search text field so that the we get output from google knowledge graph search API !!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_3.png)
+
+This is the output we get from knowledge graph search API after we write in the input!!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_4.PNG)
+
+This is the intermediate output that we get when we also have another public rest service API i.e.
+
+Dandelion text classification API where we show the probability scores for the given data to be in
+
+that particular area!!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_5.PNG)
+
+This is the button at the end to use my private rest service, where highest of all probability scores is determined and 
+
+the corresponding area to that score is taken.
+
+So, in the end we show that the given text is more likely to be placed in that area!!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_6.PNG)
+
+This is the final output of both public REST Services and private rest service i.e. the whole final output of my REST 
+
+Mashup Application!!
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab9/documentation/Screenshot_7.PNG)
+
+
+
