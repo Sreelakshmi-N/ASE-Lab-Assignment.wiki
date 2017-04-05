@@ -80,14 +80,22 @@ This is the screenshot reflecting the changes in Mlab interface
 
 ![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot12.png)
 
+# **AWS Amazon web Service**
+
 This is the deployment page in the the AWS Amazon web Service  
 
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot13.png)
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot14.png)
 
 Login web application page after hosting on AWS.
 
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot16.png)
 
 Home web application page after hosting on AWS.
 
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot15.png)
 
 ##  Amazon url
 
+http://Sample-env-4.b7njmremj5.us-west-2.elasticbeanstalk.com 
