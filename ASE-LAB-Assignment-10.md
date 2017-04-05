@@ -43,3 +43,51 @@ Deployment is done by exporting the file in eclipse IDE in .WAR format and uploa
 ## **Screenshots**
 
 This is the main landing page of the application.
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot1.png)
+
+The below page is the register page of the web application.
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot2.png)
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot3.png)
+
+The details can be seen in the Mlab interface.
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot6.png)
+
+This is the home page for the application. 
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot5.png)
+
+Here we have deleted a document in the database using delete operation.
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot7.png)
+
+This is the screenshot reflecting the changes in Home page
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot8.png)
+
+This is the operation showing Update operation.
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot10.png)
+
+The update operation is working. 
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot11.png)
+
+This is the screenshot reflecting the changes in Mlab interface
+
+![](https://github.com/Sreelakshmi-N/ASE-Lab-Assignment/blob/master/Lab10/Documentation/Screenshot12.png)
+
+This is the deployment page in the the AWS Amazon web Service  
+
+
+Login web application page after hosting on AWS.
+
+
+Home web application page after hosting on AWS.
+
+
+##  Amazon url
+
